@@ -81,6 +81,7 @@ if [ "$nobuild" == 'false' ]; then
 	# Note: Nice nice caesar-chan!
 	
 	echo "Building Wine 11.11"
+	echo "this is gonna take a while, sit tight and be patient!!!!!!!!!"
 	
 	if ! ls ./ | grep "build"; then
 		mkdir build
@@ -93,6 +94,7 @@ if [ "$nobuild" == 'false' ]; then
 		../configure --enable-archs=x86_64
 	fi
 	make -j$(nproc)
+	# just "make" but im still not sure
 fi
 
 # Set up desktop entry (if you dont have ~/.local/share/applications/ fuck you)
